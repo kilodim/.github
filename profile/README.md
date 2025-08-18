@@ -1,13 +1,13 @@
-# 🚀 KiloDim | AI-Powered Animation Revolution
+# 🚀 KILODIM | AI-Powered Animation Revolution
 
 > **Specializing in Next-Gen AI Animation Agents**
 
-[![Website](https://img.shields.io/badge/Visit-KiloDim.COM-8A2BE2?style=for-the-badge)](https://kilodim.com)
+[![Website](https://img.shields.io/badge/Visit-KILODIM.COM-8A2BE2?style=for-the-badge)](https://kilodim.com)
 [![Product](https://img.shields.io/badge/Download-Kesha_App-FF6B6B?style=for-the-badge)](https://kilodim.com)
 [![License](https://img.shields.io/badge/Research-Commercial_Use-important?style=for-the-badge)](https://kilodim.com)
 
 ## 📬 About us
-KiloDim is an AI company specializing in the field of AI animation agents. We leverage cutting-edge artificial intelligence to transform animation production, offering AI-driven solutions for animation generation, voice dubbing, and music composition. Our flagship products include the Kesha Animation Creator Suite and the Kesha Animation App, empowering creators to bring their visions to life efficiently.
+KILODIM is an AI company specializing in the field of AI animation agents. We leverage cutting-edge artificial intelligence to transform animation production, offering AI-driven solutions for animation generation, voice dubbing, and music composition. Our flagship products include the Kesha Animation Creator Suite and the Kesha Animation App, empowering creators to bring their visions to life efficiently.
 
 ## 🌟 Our Mission
 Empower creators to **build animated worlds 10x faster** ✨
